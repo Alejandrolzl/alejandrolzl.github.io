@@ -83,4 +83,14 @@
       <image:caption>Soy Cliente GNP, caso de estudio de Alejandro López</image:caption>
     </image:image>
   </url>
+  <url>
+    <loc>https://alejandrolzl.github.io/caso-designops.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://alejandrolzl.github.io/img/casos/designops/cover.jpg</image:loc>
+      <image:caption>DesignOps en una fintech, caso de estudio de Alejandro López</image:caption>
+    </image:image>
+  </url>
 </urlset>
