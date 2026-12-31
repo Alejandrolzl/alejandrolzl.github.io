@@ -13,7 +13,7 @@
   </url>
   <url>
     <loc>https://alejandrolzl.github.io/portafolio.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
     <image:image>
@@ -65,12 +65,22 @@
   </url>
   <url>
     <loc>https://alejandrolzl.github.io/caso-evergo.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <image:image>
       <image:loc>https://alejandrolzl.github.io/img/casos/evergo/inicio.jpg</image:loc>
       <image:caption>Evergo App, caso de estudio de Alejandro López</image:caption>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://alejandrolzl.github.io/caso-gnp.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://alejandrolzl.github.io/img/casos/gnp/cover.jpg</image:loc>
+      <image:caption>Soy Cliente GNP, caso de estudio de Alejandro López</image:caption>
     </image:image>
   </url>
 </urlset>
